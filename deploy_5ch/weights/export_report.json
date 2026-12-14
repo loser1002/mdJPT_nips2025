@@ -1,0 +1,184 @@
+{
+  "n_records": 163,
+  "channels": [
+    "FP2",
+    "O1",
+    "O2",
+    "C3",
+    "C4"
+  ],
+  "bundle_path": "deploy_5ch\\weights\\headband_5ch_heads.npz",
+  "bundle_size_kb": 15.37,
+  "v15_params": {
+    "th1": 39.32309840670219,
+    "th2": 43.12858574524404,
+    "tau": 4.389756356067924,
+    "w": [
+      0.3068404739672145,
+      0.22248861038463413,
+      -0.07171787199700123,
+      0.026984773355157754
+    ],
+    "b": -0.008301715295023724
+  },
+  "smoke_cpu_1block": {
+    "stai_s_score": 44,
+    "stai_s_continuous": 44.24,
+    "score_interval": [
+      39,
+      49
+    ],
+    "risk_tier": 1,
+    "risk_label": "轻微焦虑风险 (38-44)",
+    "tier_probs": {
+      "no_risk_le37": 0.1809,
+      "mild_38_44": 0.5776,
+      "high_ge45": 0.2415
+    },
+    "mode": "quick_even3",
+    "n_blocks": 1,
+    "sqi": {
+      "status": "good",
+      "blocks": [
+        {
+          "status": "good",
+          "warnings": [],
+          "channels": {
+            "FP2": {
+              "status": "good",
+              "std": 44.4029,
+              "emg_ratio": 0.0071,
+              "peak_z": 3.91
+            },
+            "O1": {
+              "status": "good",
+              "std": 130.0253,
+              "emg_ratio": 0.0008,
+              "peak_z": 4.09
+            },
+            "O2": {
+              "status": "good",
+              "std": 124.21673,
+              "emg_ratio": 0.0007,
+              "peak_z": 4.15
+            },
+            "C3": {
+              "status": "good",
+              "std": 36.94759,
+              "emg_ratio": 0.0038,
+              "peak_z": 4.31
+            },
+            "C4": {
+              "status": "good",
+              "std": 41.97603,
+              "emg_ratio": 0.006,
+              "peak_z": 4.21
+            }
+          }
+        }
+      ]
+    },
+    "latency_ms": 176.74
+  },
+  "smoke_cpu_2block": {
+    "stai_s_score": 45,
+    "stai_s_continuous": 41.86,
+    "score_interval": [
+      40,
+      50
+    ],
+    "risk_tier": 2,
+    "risk_label": "中高焦虑风险 (>=45)",
+    "tier_probs": {
+      "no_risk_le37": 0.3593,
+      "mild_38_44": 0.2123,
+      "high_ge45": 0.4284
+    },
+    "mode": "two_block_v15",
+    "n_blocks": 2,
+    "sqi": {
+      "status": "good",
+      "blocks": [
+        {
+          "status": "good",
+          "warnings": [],
+          "channels": {
+            "FP2": {
+              "status": "good",
+              "std": 44.4029,
+              "emg_ratio": 0.0071,
+              "peak_z": 3.91
+            },
+            "O1": {
+              "status": "good",
+              "std": 130.0253,
+              "emg_ratio": 0.0008,
+              "peak_z": 4.09
+            },
+            "O2": {
+              "status": "good",
+              "std": 124.21673,
+              "emg_ratio": 0.0007,
+              "peak_z": 4.15
+            },
+            "C3": {
+              "status": "good",
+              "std": 36.94759,
+              "emg_ratio": 0.0038,
+              "peak_z": 4.31
+            },
+            "C4": {
+              "status": "good",
+              "std": 41.97603,
+              "emg_ratio": 0.006,
+              "peak_z": 4.21
+            }
+          }
+        },
+        {
+          "status": "good",
+          "warnings": [],
+          "channels": {
+            "FP2": {
+              "status": "good",
+              "std": 21.77642,
+              "emg_ratio": 0.0197,
+              "peak_z": 3.81
+            },
+            "O1": {
+              "status": "good",
+              "std": 13.11842,
+              "emg_ratio": 0.0153,
+              "peak_z": 4.44
+            },
+            "O2": {
+              "status": "good",
+              "std": 11.81949,
+              "emg_ratio": 0.019,
+              "peak_z": 4.8
+            },
+            "C3": {
+              "status": "good",
+              "std": 7.23842,
+              "emg_ratio": 0.0216,
+              "peak_z": 3.12
+            },
+            "C4": {
+              "status": "good",
+              "std": 11.09641,
+              "emg_ratio": 0.037,
+              "peak_z": 3.71
+            }
+          }
+        }
+      ]
+    },
+    "latency_ms": 107.08,
+    "personal_trend": {
+      "baseline_score": 36.0,
+      "delta_score": 9.0,
+      "worsening_alert": true
+    }
+  },
+  "export_sec": 6.43
+}
